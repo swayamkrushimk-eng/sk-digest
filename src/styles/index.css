@@ -3730,8 +3730,12 @@ body.spread-active {
 
   .wf-col4-deeptoon .wf-deeptoon-img {
     width: 100%;
+    max-width: 100%;
+    height: auto;
     max-height: none;
-    transform: translateY(-18px);
+    flex: 0 0 auto;
+    object-position: top center;
+    transform: none;
   }
 
   .wf-col4-row2 {
