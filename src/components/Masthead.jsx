@@ -1,4 +1,4 @@
-function OwnBoxBadge({ showVolumeEdition = false }) {
+function OwnBoxBadge() {
   return (
     <div className="masthead-edition-wrap">
       <span className="edition-badge" aria-label="Own this box">
@@ -8,18 +8,11 @@ function OwnBoxBadge({ showVolumeEdition = false }) {
         <br />
         BOX
       </span>
-      {showVolumeEdition ? (
-        <>
-          <span className="masthead-logo-label">VOLUME 1</span>
-          <span className="masthead-edition-label">EDITION-1</span>
-        </>
-      ) : (
-        <span className="masthead-edition-label masthead-date-under">
-          OCT 2026
-          <br />
-          DEC 2026
-        </span>
-      )}
+      <span className="masthead-edition-label masthead-date-under">
+        OCT 2026
+        <br />
+        DEC 2026
+      </span>
     </div>
   );
 }
@@ -45,7 +38,7 @@ export default function Masthead({
               <span className="masthead-edition-label">EDITION-1</span>
             </div>
           ) : (
-            <OwnBoxBadge showVolumeEdition />
+            <OwnBoxBadge />
           )}
         </div>
 
