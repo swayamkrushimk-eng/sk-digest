@@ -1,4 +1,4 @@
-function OwnBoxBadge() {
+function OwnBoxBadge({ showVolumeEdition = false }) {
   return (
     <div className="masthead-edition-wrap">
       <span className="edition-badge" aria-label="Own this box">
@@ -8,11 +8,18 @@ function OwnBoxBadge() {
         <br />
         BOX
       </span>
-      <span className="masthead-edition-label masthead-date-under">
-        OCT 2026
-        <br />
-        DEC 2026
-      </span>
+      {showVolumeEdition ? (
+        <>
+          <span className="masthead-logo-label">VOLUME 1</span>
+          <span className="masthead-edition-label">EDITION-1</span>
+        </>
+      ) : (
+        <span className="masthead-edition-label masthead-date-under">
+          OCT 2026
+          <br />
+          DEC 2026
+        </span>
+      )}
     </div>
   );
 }
@@ -25,8 +32,8 @@ export default function Masthead({
     <>
       <header className="masthead" role="banner">
         <div className="masthead-left">
-          <div className="masthead-brand">
-            {showLogo && (
+          {showLogo ? (
+            <div className="masthead-brand">
               <a href="#top" className="logo-link" aria-label="SK DIGEST Home">
                 <img
                   src="/Untitled Design.png"
@@ -34,10 +41,12 @@ export default function Masthead({
                   className="masthead-logo"
                 />
               </a>
-            )}
-            <span className="masthead-logo-label">VOLUME 1</span>
-            <span className="masthead-edition-label">EDITION-1</span>
-          </div>
+              <span className="masthead-logo-label">VOLUME 1</span>
+              <span className="masthead-edition-label">EDITION-1</span>
+            </div>
+          ) : (
+            <OwnBoxBadge showVolumeEdition />
+          )}
         </div>
 
         <div className="masthead-center">
