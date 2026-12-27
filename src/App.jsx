@@ -15,7 +15,7 @@ import leadImgAnalytics from "./images/WhatsApp Image 2026-12-27 at 12.16.52.jpe
 import leadImgInstagram from "./images/WhatsApp Image 2026-12-27 at 12.16.54.jpeg";
 import genSecPhoto from "./images/WhatsApp Image 2026-12-27 at 12.59.24.jpeg";
 import coralJubileePhoto from "./images/WhatsApp Image 2026-12-27 at 13.21.11.jpeg";
-import deepToonImg from "./images/WhatsApp Image 2026-12-27 at 14.03.01.jpeg";
+import deepToonImg from "./images/deeptoon-guru-sathwik.jpeg";
 import eclipseImg from "./images/a78c45b594e67b1fd50d004376a3cc42.jpg";
 import winningTeamImg from "./images/WhatsApp Image 2026-12-27 at 14.45.57.jpeg";
 import manjulaaPhoto from "./images/WhatsApp Image 2026-12-27 at 14.56.37.jpeg";
@@ -125,9 +125,6 @@ function WireframePage({ page = 1 }) {
             </p>
             <p>
               Wishing you all and your families a very happy, successful, healthy and prosperous new year.
-            </p>
-            <p className="wf-p2-director-sign">
-              <strong>MK</strong>
             </p>
           </div>
         </section>
